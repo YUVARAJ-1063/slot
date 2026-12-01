@@ -142,7 +142,8 @@ cellpadding="10" border="5" bgcolor="cyan">
 ```
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-12-01 142311.png>)
+
+<img width="1806" height="877" alt="Screenshot 2026-12-01 142311" src="https://github.com/user-attachments/assets/c9801881-e4b5-46ef-8ae4-e49cab9123b1" />
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
